@@ -89,6 +89,47 @@ section{padding:60px 0}
 .strip ul{display:flex;flex-wrap:wrap;gap:4px 24px}
 .strip li{font:800 17px/1.5 var(--head);font-stretch:115%}
 
+.path .intro{margin-bottom:26px}
+.path .ctl{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}
+.path .ctl[hidden],.way[hidden],.play[hidden]{display:none}
+.path button{font:600 16px/1.3 "Golos Text",sans-serif;padding:11px 18px;border-radius:8px;border:2px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.path .tab[aria-pressed=true]{background:var(--violet);border-color:var(--violet);color:var(--night)}
+.path .play{border-color:var(--mint)}
+.path .play i{font-style:normal;color:var(--mint);margin-right:6px}
+.path .way+.way{margin-top:48px}
+.path .way>h3{margin-bottom:22px}
+.path.live .way>h3{display:none}
+.path.live .way{margin:0}
+.path ol>li{position:relative;padding:0 0 34px 30px;transition:opacity .35s}
+.path ol>li.soon{opacity:.12}
+.path ol>li::before{content:"";position:absolute;left:6px;top:12px;bottom:-12px;width:2px;background:var(--line)}
+.path ol>li:last-child::before{display:none}
+.path ol>li::after{content:"";position:absolute;left:0;top:4px;width:14px;height:20px;background:var(--mint);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.path .at{font:500 13px/1.4 "Martian Mono",monospace;color:var(--lilac);margin:4px 0 6px}
+.path h4{margin:0 0 6px;font:800 20px/1.25 var(--head);font-stretch:110%}
+.what-is p{color:var(--soft);margin:0}
+.see{display:grid;gap:10px;margin-top:16px;align-content:start}
+.see p{margin:0}
+.see .who{font-size:14px;color:var(--grey);margin-bottom:2px}
+.msg{max-width:400px;padding:11px 15px 13px;border-radius:4px 14px 14px;background:var(--deep);border:1px solid var(--line);line-height:1.45}
+.msg.bot,.msg.team{justify-self:end;border-radius:14px 4px 14px 14px;border-color:var(--mint)}
+.msg.team{border-color:var(--violet)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags li{border:1px dashed #5d6b77;color:var(--grey);border-radius:8px;padding:7px 13px;font-size:16px}
+.tags .hit{border:2px solid var(--mint);color:var(--ink);font-weight:600}
+.tags .hit::before{content:"\2713";color:var(--mint);margin-right:8px}
+.crmcard,.tgcard{max-width:440px;border-radius:12px;background:var(--deep);border:2px solid var(--mint);padding:15px 18px}
+.crmcard h5{margin:0 0 6px;font:600 17px/1.4 "Golos Text",sans-serif}
+.crmcard dl div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:6px 0;border-top:1px solid var(--line);font-size:16px}
+.crmcard dt{color:var(--grey)}
+.tgcard{border:1px solid var(--line)}
+.tgcard .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tgcard .opts span{background:#1b3b56;border-radius:7px;padding:6px 14px;font-size:15px}
+@media(min-width:760px){
+.path ol>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;padding:0 0 44px 44px}
+.see{margin-top:0}
+}
+
 .sec p{color:var(--soft);margin:0}
 .three{display:grid;gap:40px;margin-top:36px}
 .what .col h3{margin-bottom:14px}

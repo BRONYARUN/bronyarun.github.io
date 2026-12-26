@@ -10,7 +10,7 @@ Every page has an English version and a Russian one (`ru.html` for the home page
 - `refunds.html`: cancellation and refund policy
 - `data-deletion.html`: how to delete data received through Facebook, Instagram or Threads
 - `terms.html`: Terms of Service of the Bronyarun platform (English, Spanish, Russian)
-- `assets/site.css`, `assets/shield.js`: styles and the shield animation (the page works without scripts)
+- `assets/site.css`, `assets/shield.js`, `assets/path.js`: styles, the shield animation and the example of a request (the page works without scripts)
 - `assets/img/`: brand logo, crystal and background
 - `assets/fonts/`: self-hosted fonts (SIL Open Font License, texts next to them)
 

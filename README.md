@@ -16,4 +16,4 @@ Every page has an English version and a Russian one (`ru.html` for the home page
 
 The Privacy Policy is published from the `Privacy-Policy` repository at https://bronyarun.github.io/Privacy-Policy/
 
-Operator: BRONYARUN LLC (Florida). Privacy contact: privacy@bronyarun.com
+Operator: BRONYARUN LLC (Florida). Privacy contact: bronyarun.aio@gmail.com

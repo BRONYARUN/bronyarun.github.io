@@ -14,6 +14,8 @@ Every page has an English version and a Russian one (`ru.html` for the home page
 - `assets/img/`: brand logo, crystal and background
 - `assets/fonts/`: self-hosted fonts (SIL Open Font License, texts next to them)
 
-The Privacy Policy is published from the `Privacy-Policy` repository at https://bronyarun.github.io/Privacy-Policy/
+The Privacy Policy is published from the `Privacy-Policy` repository at https://bronyarun.com/Privacy-Policy/
 
-Operator: BRONYARUN LLC (Florida). Privacy contact: bronyarun.aio@gmail.com
+The site is served by GitHub Pages at https://bronyarun.com/ (file `CNAME`); `www.bronyarun.com` and `bronyarun.github.io` redirect there.
+
+Operator: BRONYARUN LLC (Florida). Privacy contact: info@bronyarun.com
